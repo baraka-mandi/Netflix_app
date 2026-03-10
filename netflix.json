@@ -33,22 +33,6 @@
         "imdb_score": 8.2
     },
     {
-        "id": "tm70993",
-        "title": "Life of Brian",
-        "type": "MOVIE",
-        "description": "This was a great movie",
-        "release_year": 2026,
-        "age_certification": "R",
-        "runtime": 94,
-        "genres": [
-            "comedy"
-        ],
-        "production_countries": [
-            "GB"
-        ],
-        "imdb_score": 8.0
-    },
-    {
         "id": "ts22164",
         "title": "Monty Python's Flying Circus",
         "type": "SHOW",
@@ -69,7 +53,7 @@
         "id": "tm14873",
         "title": "Dirty Harry",
         "type": "MOVIE",
-        "description": "When a madman dubbed 'Scorpio' terrorizes San Francisco, hard-nosed cop, Harry Callahan \u2013 famous for his take-no-prisoners approach to law enforcement \u2013 is tasked with hunting down the psychopath. Harry eventually collars Scorpio in the process of rescuing a kidnap victim, only to see him walk on technicalities. Now, the maverick detective is determined to nail the maniac himself.",
+        "description": "Sample Description",
         "release_year": 1971,
         "age_certification": "R",
         "runtime": 102,
@@ -1965,24 +1949,6 @@
         "genres": [
             "reality",
             "comedy",
-            "drama",
-            "scifi"
-        ],
-        "production_countries": [
-            "US"
-        ],
-        "imdb_score": 7.8
-    },
-    {
-        "id": "tm192405",
-        "title": "Gattaca",
-        "type": "MOVIE",
-        "description": "In a future society in the era of indefinite eugenics, humans are set on a life course depending on their DNA. Young Vincent Freeman is born with a condition that would prevent him from space travel, yet is determined to infiltrate the GATTACA space program.",
-        "release_year": 1997,
-        "age_certification": "PG-13",
-        "runtime": 106,
-        "genres": [
-            "thriller",
             "drama",
             "scifi"
         ],
